@@ -25,22 +25,29 @@ Like seen here:
 
 <img width="702" alt="image" src="https://user-images.githubusercontent.com/96653465/205239495-428c7bd3-631f-4a40-9992-b24433d170dd.png">
 
+
+
 <br /> <br />
 
+
+
+
+
+
 ## Installation
+
+
+Now go to Firebase / Project Settings / General and scroll Down and Copy the Firebase Config.
+<br /> <br />
 
 Press here to deploy
 
 <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAshanime%2FAshanime-Web-App&project-name=ashanime-web-app&repository-name=ashanime-web-app&redirect-url=https%3A%2F%2Fgithub.com%2FAshanime%2FAshanime-Web-App%2Fwiki&demo-title=Ashanime%20Web%20App&demo-description=An%20Ad%20free%20responsive%20web%20application%20built%20with%20the%20intention%20of%20providing%20a%20pleasent%20anime%20experience.&demo-url=https%3A%2F%2Fashanime.pro%2F&demo-image=https%3A%2F%2Fuser-images.githubusercontent.com%2F96653465%2F187176391-6052d729-561b-4ee8-b967-4092d66b6a52.jpeg"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
 
 It will say failed to deploy.
-Now go to Firebase to put in the Firebase data.
 
 
-
-## Firebase Installation
-
-Create a firebaseConfig.js file in Ashanime-Web-App/src/firebase and insert your firebase config details therein.
+Then Create a firebaseConfig.js file in Ashanime-Web-App/src/firebase and insert your previosly copied Firebase Config details therein.
 Be sure to create an export const with the name "firebaseConfig".
 See example below:
 
