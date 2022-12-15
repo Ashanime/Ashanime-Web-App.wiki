@@ -6,3 +6,7 @@
   <img width="290" alt="image" src="https://user-images.githubusercontent.com/96653465/187175995-a9dcfa81-ade4-4e8d-accb-33f920aa3cae.jpeg">
   
 </div>
+
+![image](https://user-images.githubusercontent.com/46091052/207386754-c71d5a03-ea8f-4a81-934f-b826ac7d4f5d.png)
+![image](https://user-images.githubusercontent.com/46091052/207388261-81682993-b0ef-4d46-95b8-38fc89f40fd6.png)
+![image](https://user-images.githubusercontent.com/46091052/207388312-02bf681c-7e54-40d0-8dd5-d40d957aa6d3.png)
