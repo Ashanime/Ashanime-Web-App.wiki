@@ -1,6 +1,6 @@
 
 
-### Firebase Installation
+## Firebase Installation
 
 To use Ashanime with firebase, create a firebaseConfig.js file in Ashanime-Web-App/src/firebase and insert your firebase config details therein.
 Be sure to create an export const with the name "firebaseConfig".
@@ -19,7 +19,9 @@ export const firebaseConfig = {
 };
 ```
 
-### Firebase rules configuration
+<br />
+
+## Firebase rules configuration
 
 To secure your firebase app and allow it to correctly work with Ashanime, please access your realtime database rules:
 
@@ -44,6 +46,10 @@ Then, insert the following code into your rules:
 Like seen here:
 
 <img width="702" alt="image" src="https://user-images.githubusercontent.com/96653465/205239495-428c7bd3-631f-4a40-9992-b24433d170dd.png">
+
+<br /> <br />
+
+## Installation
 
 
 You need to have `nodejs` and `git` installed on your pc for the upcoming steps.
